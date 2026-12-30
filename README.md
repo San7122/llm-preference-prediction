@@ -10,7 +10,7 @@
 ## Results (verified)
 
 | Version | Approach | OOF / validation log loss | Accuracy | Public log loss | Public rank |
-|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|
 | V1 | TF-IDF difference + Logistic Regression | 1.0919 (hold-out) | 42.01% | 1.09847 | 487 |
 | V2 | 50 hand-crafted features + XGBoost | 1.02681 (grouped OOF) | 47.35% | 1.02473 | 348 |
 | V3 | V2 + MiniLM embedding diff/cosine (435 features) + XGBoost | 1.02250 (grouped OOF) | 47.58% | **1.02316** | **341 / 519** |
